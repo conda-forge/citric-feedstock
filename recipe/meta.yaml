@@ -1,6 +1,6 @@
 {% set name = "citric" %}
 {% set python_min = "3.11" %}
-{% set version = "3.0.0" %}
+{% set version = "3.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/citric-{{ version }}.tar.gz
-  sha256: d77852aaf54a400e0737f54b336ef8276030d1086bfc5886bf10a94942ee6169
+  sha256: 6e66fb7853e321e74967233efd55b7e07b8d0073116e6df469babea38e4bca81
 
 build:
   noarch: python
