@@ -1,5 +1,4 @@
 {% set name = "citric" %}
-{% set python_min = "3.11" %}
 {% set version = "3.1.0" %}
 
 package:
